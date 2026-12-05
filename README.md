@@ -104,10 +104,7 @@ Cada operación muestra su tiempo en nanosegundos, medido solo sobre la estructu
 
 Cada tabla se crea con capacidad `n / 0.9 + 1`, de modo que la ocupación al cargar queda en 45%, por debajo del 50% recomendado para cuckoo hashing con dos tablas (Pagh y Rodler, 2004). Con 33 millones de personas no se produce ningún rehash, y en memoria se usan unos 0.8 GB.
 
-## 👥 Autores
+## 🔩 Mejoras futuras
 
-Grupo 4, Estructuras de Datos Avanzadas, Universidad San Ignacio de Loyola (USIL).
-
-* Integrante 1
-* Integrante 2
-* Integrante 3
+- Si bien es cierto, teóricamente, la inserción debería tener una complejidad constante, sin embargo para este proyecto existen algunas excepciones como por ejemplo cuando no existe algún dato de la persona en el catalogo.txt, en ese caso la inserción ya pasaría a ser más costosa, es por eso que se recomienda que las inserciones sean diferidas y también de que no se "desordene" la estructura en disco.
+- Se recomienda que la generación de los DNI sea directamente en cadenas, no en números para evitar el costo computacional de convertirlos.
